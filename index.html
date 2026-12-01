@@ -45,6 +45,66 @@ a {
   font-family: Helvetica, sans serif;
   color: rgb(241, 74, 158)
 }
+.flip-card {
+  background-color: transparent;
+  width: 300px;
+  height: 200px;
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  -webkit-backface-visibility: hidden; 
+  backface-visibility: hidden;
+}
+
+.flip-card-front {
+  background-color: #bbb;
+  color: black;
+}
+
+.flip-card-back {
+  background-color: rgb(248, 163, 189);
+  color: white;
+  transform: rotateY(180deg);
+}
+P {
+  font-family: Helvetica, sans-serif;
+  color: rgb(241, 74, 158)
+}
+h3 {
+  font-family: Helvetica, sans-serif;
+  font-style: italic;
+  color: rgb(241, 2, 42);
+}
+
+.first-sentence {
+  font-family: Helvetica, sans-serif;
+  font-style: italic;
+  text-decoration: underline;
+  background-color: rgb(248, 180, 200)
+}
+a {
+  background-color:aliceblue;
+}
+a:hover {
+background-color: rgb(53, 243, 250);
+}
 </style>
 
 <body>
@@ -52,16 +112,51 @@ a {
 <h2>Buy it.
   <br>
   $199.99 MONEYS</h2>
-  <ul>
-  <li><a href="default.asp">Home</a></li>
-  <li><a href="contact.asp">Contact</a></li>
-  <li><a href="about.asp">About</a></li>
-</ul>
-  <div class="card">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEtWus0BpVWbja04ditxURLefenZeTlKyL745I7JgkdA&s=10">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8zKRfZjV5n3OLlHNCGXhNyzUGL55srU--udUKiN6HqQ&s=10"
-  width="420">
-
+  <p>in order to convince you i have found a nice read down below. click link here</p>
+<br>
+<img src="https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/SuccessKid.jpg/330px-SuccessKid.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" width="300px">
+<br>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV2ZKZUv24k6iBfig66wQkEbEBPExKyCiXPa7PmmxExQ&s=10"
+width="290px">
+<br>
+<p><strong>shoes=helvetica</strong></p>
+<br>
+   <div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4YI5zZcegedPcRNn-SpHPvcMs9yK2eXXplNU4CWqLwQ&s=10" alt="Avatar" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <h3>BUY ME NOW</h3>
+      <p>I WILL INSTALL HELVETICA IN EVERY BROWSER</p>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTro4ISLFpb10yx0rtiXZ05Tstfm3nbXDbHk2r1MP3EOQ&s=10" width="170px">
+      <br>
+      <p>(but imagine it's in helvetica)
+      </p>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<h2>HELVETICA YAMS TO YOUR RIGHT</h2>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQ1pWBQWAwKhZ3ho-TH3rT3TzLdF6916aBRp6Uy1QZg&s=10" width="300px">
+<div id="info">
+<p>
+  <span class="first-sentence">Helvetica, originally named <em>Neue Haas Grotesk</em>, is a widely used sans-serif typeface designed in 1956–1957 by the Swiss typeface designer Max Miedinger under the direction of Eduard Hoffmann, head of the Haas Type Foundry in Münchenstein, near Basel, Switzerland.</span>
+</p>
+<p>
+<span class="first-sentence">Helvetica is a neo-grotesque design based chiefly on the 1890s typeface Akzidenz-Grotesk.</span> It has a high x-height, strokes that end on horizontal or vertical lines, and tight letter spacing, which give it a dense, solid appearance. Haas developed it to compete with Akzidenz-Grotesk in the Swiss market, during a revival of interest in grotesque sans-serifs that also produced Adrian Frutiger's Univers.
+</p>
+<p>
+<span class="first-sentence"> 1959 the typeface was adapted for Linotype typesetting machines and renamed Helvetica, Latin for "Swiss", at Hoffmann's suggestion; the name also drew on Switzerland's reputation as a center of modern graphic design.</span> It became a hallmark of the International Typographic Style and one of the most popular typefaces of the mid-20th century, and its inclusion as a core PostScript font in the 1980s secured its place in digital typesetting. Many variants have since been released, including Neue Helvetica (1983) and Helvetica Now (2019).
+<br>
+<a href="http://kupferschrift.de/cms/2014/10/i-had-never-loved-helvetica/">"I have never loved Helvetica"</a> <p>read the article...</p>
+</p>
+</div>
 </body>
-
 </html>
